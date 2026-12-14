@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "id": "atlas-companion",
+  "name": "Atlas Companion",
+  "version": "0.9.1",
+  "description": "Draft project briefs and check-ins in English or Chinese, save them as Markdown, and open the Atlas Bot template for Orca Swarm.",
+  "author": { "name": "AnySwarm", "url": "https://github.com/AnySwarm" },
+  "repository": "https://github.com/AnySwarm/orca-swarm",
+  "homepage": "https://github.com/AnySwarm/orca-swarm",
+  "license": "MIT",
+  "icon": "assets/atlas.png",
+  "cover": { "path": "assets/cover.png", "alt": "Atlas Companion example brief for a read-only quickstart review" },
+  "engines": { "orca": ">=1.4.305" },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [{
+      "id": "atlas-companion",
+      "title": "Atlas Companion",
+      "icon": "bot",
+      "entry": "src/panel.tsx",
+      "ui": "components"
+    }]
+  }
+}
